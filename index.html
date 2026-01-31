@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shardex SMP</title>
+
+<style>
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    background:#0b0f1a;
+    color:white;
+    line-height:1.6;
+}
+
+/* ===== HEADER ===== */
+header{
+    background: linear-gradient(90deg,#ff4ec7,#7a5cff);
+    padding:20px;
+    text-align:center;
+}
+
+header img{
+    width:120px;
+    margin-bottom:10px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+/* ===== NAV ===== */
+nav{
+    background:#111827;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff4ec7;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    padding:40px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ===== CARDS ===== */
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#161b2e;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 15px rgba(255,78,199,0.4);
+}
+
+/* ===== IP BOX ===== */
+.ip-box{
+    background:#161b2e;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.ip-box button{
+    margin-top:10px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ===== SNEAK PEAK ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="shardexlogo.png" alt="Shardex Logo">
+    <h1>Shardex SMP</h1>
+    <p>Ultimate Minecraft Survival Experience</p>
+</header>
+
+<!-- ===== NAV ===== -->
+<nav>
+    <a href="#features">Features</a>
+    <a href="#ranks">Ranks</a>
+    <a href="#staff">Staff</a>
+    <a href="#ip">Join</a>
+    <a href="#gallery">Sneak Peek</a>
+</nav>
+
+<!-- ===== FEATURES ===== -->
+<section class="container" id="features">
+<h2>✨ Server Features</h2>
+<br>
+<div class="card-grid">
+    <div class="card">🎁 Crates</div>
+    <div class="card">🏪 Shops</div>
+    <div class="card">👑 Ranks</div>
+    <div class="card">⚔ Kits</div>
+    <div class="card">🎉 Giveaways</div>
+</div>
+</section>
+
+<!-- ===== RANKS ===== -->
+<section class="container" id="ranks">
+<h2>🍎 Server Ranks</h2>
+<br>
+<div class="card-grid">
+    <div class="card">🍪 Cookie</div>
+    <div class="card">🥔 Potato</div>
+    <div class="card">🌸 Pink Cherry</div>
+    <div class="card">🍈 Lychee</div>
+    <div class="card">🍎 Apple</div>
+</div>
+</section>
+
+<!-- ===== STAFF ===== -->
+<section class="container" id="staff">
+<h2>🛡 Staff Team</h2>
+<br>
+<div class="card-grid">
+    <div class="card">👑 Helloshardex<br>Founder</div>
+    <div class="card">👑 Surydipgohil1<br>Founder</div>
+    <div class="card">⭐ M. Zarrar<br>Co Owner</div>
+    <div class="card">🛠 Not Kaizen<br>Admin</div>
+</div>
+</section>
+
+<!-- ===== IP JOIN BOX ===== -->
+<section class="container" id="ip">
+<h2>🌐 Join Server</h2>
+<br>
+<div class="ip-box">
+    <h3 id="serverIP">shardexmcs2.aternos.me:14060</h3>
+    <button onclick="copyIP()">Copy IP</button>
+</div>
+</section>
+
+<!-- ===== SNEAK PEAK ===== -->
+<section class="container" id="gallery">
+<h2>📸 Sneak Peek</h2>
+<br>
+<div class="gallery">
+    <img src="image12.png" alt="Sneak Peak 1">
+    <img src="image13.png" alt="Sneak Peak 2">
+    <img src="image14.png" alt="Sneak Peak 3">
+    <img src="image15.png" alt="Sneak Peak 4">
+    <img src="image16.png" alt="Sneak Peak 5">
+    <img src="image17.png" alt="Sneak Peak 6">
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Shardex SMP — All Rights Reserved</p>
+</footer>
+
+<script>
+function copyIP(){
+    const ip = document.getElementById("serverIP").innerText;
+    navigator.clipboard.writeText(ip);
+    alert("Server IP Copied!");
+}
+</script>
+
+</body>
+</html>
